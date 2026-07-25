@@ -13,7 +13,13 @@ data class User(
     var resumeUrl: String ="",// 0: Candidate, 1: Recruiter, 2: Company Admin
     val skills: ArrayList<String> = ArrayList(),
     var experience: ArrayList<Experience> = ArrayList(),
-    val connectionsCount: Int = 0
+    val connectionsCount: Int = 0,
+    val nameCompany: String = "",
+    val industry: String = "",
+    val locationCompany: String = "",
+    val description: String = "",
+    val logoUrl: String = "",
+    val ownerId: String = ""
 ) {
     constructor() : this("", "", "", "", "", "", "", "", 0,"", ArrayList(), ArrayList(), 0)
 }

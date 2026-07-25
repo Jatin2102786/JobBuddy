@@ -176,7 +176,7 @@ class DashboardFragment : Fragment() {
     }
 
     private fun generateExcel(outputStream: OutputStream) {
-        val workbook = Workbook(outputStream, "FreelancingBot", "1.0")
+        val workbook = Workbook(outputStream, "Job Buddy", "1.0")
         val worksheet = workbook.newWorksheet("Proposals")
 
         // 1. Headers (Matching your job data class fields)
